@@ -21,7 +21,7 @@
     ];
   };
 
-  vendorHash = "sha256-8WetrMeLyyecyX6mYQRgv/AenHDnkDDsVepAAw4qv/I=";
+  vendorHash = "sha256-784tJdxymu38NsWlTLA4q0PtldtHRC/e2k7TEW0Ch4I=";
 
   # A fixed-output derivation's store path depends only on its name and hash,
   # so giving both packages the same name lets them share the vendored modules.
