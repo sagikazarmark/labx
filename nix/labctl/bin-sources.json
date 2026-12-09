@@ -1,0 +1,21 @@
+{
+  "version": "0.1.121",
+  "platforms": {
+    "x86_64-linux": {
+      "url": "https://github.com/iximiuz/labctl/releases/download/v0.1.121/labctl_linux_amd64.tar.gz",
+      "hash": "sha256-ipSpKkX97E+c6N82WP10TGqMu2IMKScf3N5Pf4Wnogs="
+    },
+    "aarch64-linux": {
+      "url": "https://github.com/iximiuz/labctl/releases/download/v0.1.121/labctl_linux_arm64.tar.gz",
+      "hash": "sha256-wGsMZn47WVdxWx4rYFHMcuhY/TC24UEMqfBbP3iXkTI="
+    },
+    "x86_64-darwin": {
+      "url": "https://github.com/iximiuz/labctl/releases/download/v0.1.121/labctl_darwin_amd64.tar.gz",
+      "hash": "sha256-FvcdB1Vn9qGG8JgitcP+hf695gfV8odgkY9FItPOdgc="
+    },
+    "aarch64-darwin": {
+      "url": "https://github.com/iximiuz/labctl/releases/download/v0.1.121/labctl_darwin_arm64.tar.gz",
+      "hash": "sha256-PGdhE4SgovlUY1ct78cJ5po9Wu4RIeQ+3r9cuHmSMCs="
+    }
+  }
+}

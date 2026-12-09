@@ -13,6 +13,49 @@
 go install github.com/sagikazarmark/labx@latest
 ```
 
+### Nix
+
+The repository is a Nix flake. Prebuilt binaries are available from the [`iximiuz-labs`](https://app.cachix.org/cache/iximiuz-labs) Cachix cache
+(accept the flake's `nixConfig` when prompted, or run `cachix use iximiuz-labs`).
+
+```shell
+nix run github:sagikazarmark/labx -- --help
+
+# or install it into your profile
+nix profile install github:sagikazarmark/labx
+```
+
+The flake provides the following packages:
+
+| Package      | Description                                                                                          |
+| ------------ | ---------------------------------------------------------------------------------------------------- |
+| `labx`       | labx built from source (default)                                                                     |
+| `labctl`     | [labctl](https://github.com/iximiuz/labctl) built from source, at the version required in `go.mod`   |
+| `labctl-bin` | labctl prebuilt binary from the GitHub releases                                                      |
+
+`labctl` is a Go tool dependency of labx (`go tool labctl`), so the Nix package always matches the version in `go.mod`, whether that is a release or a commit.
+`labctl-bin` is pinned to a release in `nix/labctl/bin-sources.json`: run `nix/labctl/update-bin.sh` after bumping labctl to a new release (`nix flake check` fails until you do).
+
+It also provides an overlay (`overlays.default`) that adds `labx`, `labctl` and `labctl-bin` to nixpkgs:
+
+```nix
+{
+  inputs.labx.url = "github:sagikazarmark/labx";
+
+  outputs = { nixpkgs, labx, ... }: {
+    nixosConfigurations.example = nixpkgs.lib.nixosSystem {
+      modules = [
+        { nixpkgs.overlays = [ labx.overlays.default ]; }
+        ({ pkgs, ... }: { environment.systemPackages = [ pkgs.labx pkgs.labctl ]; })
+      ];
+    };
+  };
+}
+```
+
+> [!NOTE]
+> `labx` calls `labctl` at runtime. The Nix package puts `labctl` on its `PATH` as a fallback, so a `labctl` you install yourself is used first.
+
 > [!NOTE]
 > Better installation methods will be provided once the tool becomes more stable.
 
