@@ -7,3 +7,6 @@ inputs:
     inputs:
       nixpkgs:
         follows: nixpkgs
+  # This repository's flake: provides labctl at the version required in go.mod.
+  labx:
+    url: path:.
