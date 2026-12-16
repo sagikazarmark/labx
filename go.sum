@@ -81,8 +81,8 @@ github.com/gorilla/websocket v1.5.3 h1:saDtZ6Pbx/0u+bgYQ3q96pZgCzfhKXGPqt7kZ72aN
 github.com/gorilla/websocket v1.5.3/go.mod h1:YR8l580nyteQvAITg2hZ9XVh4b55+EU/adAjf1fMHhE=
 github.com/inconshreveable/mousetrap v1.1.0 h1:wN+x4NVGpMsO7ErUn/mUI3vEoE6Jt13X2s0bqwp9tc8=
 github.com/inconshreveable/mousetrap v1.1.0/go.mod h1:vpF70FUmC8bwa3OWnCshd2FqLfsEA9PFc4w1p2J65bw=
-github.com/iximiuz/labctl v0.1.121 h1:R++/kvIPAXlra1x1WVpbtSqOlMQD9v+tJw1vzJZG/e8=
-github.com/iximiuz/labctl v0.1.121/go.mod h1:8O49n1smdxmh9FBtHNyGhL3HavmfmmBwX2yWwVw/Q2A=
+github.com/iximiuz/labctl v0.1.122 h1:/Zb0zZpUS3FIjigaW1/Sz+5MrHfpW0St1DLj0q3+fGM=
+github.com/iximiuz/labctl v0.1.122/go.mod h1:8O49n1smdxmh9FBtHNyGhL3HavmfmmBwX2yWwVw/Q2A=
 github.com/iximiuz/wsmux v0.0.3-0.20260710113425-28e755833bdb h1:1VCEMWKzNf0xLRgYgGNQKQn4+iKg2nijSDgi7EoAB9g=
 github.com/iximiuz/wsmux v0.0.3-0.20260710113425-28e755833bdb/go.mod h1:+IvyRBzS/8aTWqvWpqg/7mb3zGYgALzUpC6IuXb/vIo=
 github.com/klauspost/compress v1.19.2 h1:hMRETovs/pu/dVWN7zIT1PGG8t509MwT6bO7XSi26R8=
